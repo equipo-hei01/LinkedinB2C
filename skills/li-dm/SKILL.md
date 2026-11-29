@@ -121,6 +121,12 @@ Then stop. A third follow-up converts nobody and costs the relationship.
 >
 > **Reactivar una conversación dormida** (la persona respondió alguna vez y lleva 30 días o más sin mensajes). De 2 a 4 líneas: retoma lo último que contó, con sus palabras; trae un motivo nuevo y real para contestar; termina en una pregunta fácil. Nunca "solo quería saber cómo va", "¿pudiste verlo?", culpa ni la oferta. Si no hay motivo nuevo, no se escribe. Si hace menos de 30 días, no es reactivar: es el seguimiento del día 4 o 10 (fuente: Link360, "Las 42 skills de captación con Claude", nov 2026).
 
+> **Regla de la casa: interés en una formación o un servicio** (los mensajes que van directo a la oferta suenan a robot; primero se entiende la necesidad). Cuando alguien pregunta por un curso, una formación, el precio o un servicio, o dice "me interesa", la conversación va en este orden, un paso por mensaje y esperando su respuesta:
+> 1. **Primero su expectativa.** Una pregunta abierta y corta sobre lo que quiere resolver: "¿Qué te gustaría resolver ahora con esto?", "¿Qué esperas llevarte?", "¿Qué está pasando en tu equipo que te hizo pensar en esto?". Sin la ficha del curso ni el temario. Si preguntó el precio, se responde en una línea, sin rodeos, y se sigue con la pregunta.
+> 2. **Después, el calce honesto.** Con lo que contó, en sus palabras: qué parte del curso o del servicio cubre eso, con un ejemplo concreto del material, y qué parte no. Si no lo cubre, se dice.
+> 3. **Recién ahí, la opción a la medida.** Si su necesidad no calza del todo con lo estándar, se ofrece como pregunta armarle una propuesta personalizada (formación individual o para su equipo): "¿Te sirve que te arme algo a la medida para eso?". Si calza, va el link o el siguiente paso.
+> Nunca: "¿te interesa la formación tal como está?", el temario completo en el primer mensaje, dos preguntas en un mensaje, listas o viñetas en un DM ni el mismo molde para todos. Cada mensaje retoma algo que la persona dijo. Si el usuario ya mandó la ficha o el precio sin preguntar antes, el siguiente mensaje vuelve al paso 1.
+
 ## Never
 
 - Never send an automated connection or message sequence. Automated outreach

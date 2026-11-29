@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.12.0
+- **DMs más humanos ante el interés en una formación o un servicio:** primero se pregunta qué quiere resolver la persona, después se dice con honestidad qué cubre la oferta y qué no, y recién ahí se ofrece una propuesta a la medida, como pregunta; un paso por mensaje. Forma nueva en `li-dm`, aplicada en el agente de conversaciones y en la ronda.
+- La revisora suma el chequeo "suena a persona, no a agente": retoma lo que dijo la persona, una sola pregunta, sin viñetas ni folleto y sin repetir el molde entre mensajes.
+
 ## 1.11.0
 - **Venta por cuentas, proactiva:** agente nuevo `cuentas-li` y tarea `cuentas-objetivo-semanal` (lunes 10:30). Revisa las 30 cuentas (semáforo y siguiente paso), detecta quién falta en cada una (quien firma, quien impulsa, quien puede frenar), completa los links en una visita de solo lectura y deja la acción del mes con cada cliente (recompra, referido o caso con cifras). Plantilla "Las 30 cuentas" en `datos/cuentas-objetivo.md`.
 - **Cola de bienvenidas:** la tarea diaria parte por las bienvenidas PENDIENTE de días anteriores, en orden (cuentas objetivo, A, B) y dentro del cupo del día (15 menos lo enviado, con 3 reservados para la ronda); reescribe las que tengan vocabulario viejo o más de 14 días y descarta las B de más de 21.
