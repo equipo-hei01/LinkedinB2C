@@ -1,5 +1,8 @@
 # Cambios
 
+## 1.12.1
+- La revisora también pide variar saludo y despedida entre mensajes (sin fórmula fija).
+
 ## 1.12.0
 - **DMs más humanos ante el interés en una formación o un servicio:** primero se pregunta qué quiere resolver la persona, después se dice con honestidad qué cubre la oferta y qué no, y recién ahí se ofrece una propuesta a la medida, como pregunta; un paso por mensaje. Forma nueva en `li-dm`, aplicada en el agente de conversaciones y en la ronda.
 - La revisora suma el chequeo "suena a persona, no a agente": retoma lo que dijo la persona, una sola pregunta, sin viñetas ni folleto y sin repetir el molde entre mensajes.
