@@ -58,7 +58,7 @@ Una de estas:
 5b. **"Ahora no".** Si la persona dice que le interesa pero no es el momento, no insistas: acuerda cuándo volver a escribirle y pásala a NUTRIR con esa fecha en "Seguimiento (fecha)". Si no dio fecha, propón una en el mensaje ("¿te escribo en marzo?") y anótala cuando la confirme.
 5c. **Cómo lo dicen ellos.** Cuando una persona describe su problema con palabras propias en un comentario o un DM, anota la frase textual (sin nombre ni empresa) en la sección "Cómo lo dicen ellos" de su arquetipo en `arquetipos.md`, sin repetir frases que ya estén.
 6. **Cuando alguien agenda**, pásalo a `cierre-li` (fila en `reuniones.md` y guía del día antes). No crees la tarea programada de la reunión: déjala anotada en `pendientes-hoy.md` para que la tarjeta se la pregunte al usuario.
-7. **Pasa los DMs por la revisora de marca** (`revisora-marca`) o, si no puedes, por `li-human`.
+7. **Chequeo y revisión.** Corre `python -X utf8 skills/li-dm/dmcheck.py <archivo de la ronda>` y corrige todo ERROR; después **Pasa los DMs por la revisora de marca** (`revisora-marca`) o, si no puedes, por `li-human`.
 8. **Anota la ronda** al final de `rondas_log.md` en la carpeta de trabajo (créalo si no existe), una línea por ronda: `fecha · personas revisadas · DMs listos · citas ofrecidas`. El tablero del viernes cuenta estas líneas para el hábito de 2 rondas por semana.
 
 ## Entrega: tabla de aprobación

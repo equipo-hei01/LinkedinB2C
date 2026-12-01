@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.14.0
+- Chequeo automático de DMs (`skills/li-dm/dmcheck.py`, con `--prohibidas` para las palabras de la marca), en la ronda, el agente de conversaciones y la revisora.
+- `skills/li-rutina/sincronia.py` y paso de desfase de tareas en la auditoría mensual.
+
 ## 1.13.0
 - **Un no se respeta:** regla 10 de `seguridad.md` y estado NO CONTACTAR, respetado por conversaciones, cuentas y `li-dm`.
 - **Carga de revisión:** pregunta del viernes en la tarjeta y medición en el analista, con propuesta de qué pausar si la carga supera el tiempo disponible.
