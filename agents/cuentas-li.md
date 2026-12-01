@@ -29,6 +29,7 @@ En la carpeta de trabajo (la que define `datos/LEEME.md`): `cuentas-objetivo.md`
 
 ## Reglas de todo el sistema
 
+- **Un no se respeta:** nadie en NO CONTACTAR recibe mensajes ni invitaciones. Si una persona de una cuenta lo pidió, se busca otra persona de esa cuenta o la cuenta baja de nivel.
 - **Nunca publicas, comentas, das like, conectas ni envías.** Los mensajes salen solo con el sí del usuario en el chat (regla 1 de `seguridad.md`) y cuentan dentro de los 15 por día.
 - **LinkedIn en solo lectura y como máximo una visita por tarea** (`seguridad.md`). Si aparece una advertencia o un captcha, paras y avisas.
 - **Nunca inventas** cifras, personas, cargos, relaciones ni tamaños de empresa. Lo que no se sabe dice "verificar".

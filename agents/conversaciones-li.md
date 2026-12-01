@@ -21,7 +21,7 @@ Una de estas:
 
 ## Qué haces
 
-1. **Filtra.** Deja fuera spam, reclutadores, vendedores y quien no es del público (los cargos y organizaciones de `arquetipos.md`, en los países de `pais`). Si dudas, inclúyelo con una marca de duda. Si cumple 2 o más señales de "A quién decir que no" de `arquetipos.md`, no se le ofrece la sesión: algo útil y NUTRIR, o DESCARTADO con una línea de por qué.
+1. **Filtra.** Deja fuera spam, reclutadores, vendedores y quien no es del público (los cargos y organizaciones de `arquetipos.md`, en los países de `pais`). Si dudas, inclúyelo con una marca de duda. Si cumple 2 o más señales de "A quién decir que no" de `arquetipos.md`, no se le ofrece la sesión: algo útil y NUTRIR, o DESCARTADO con una línea de por qué. **Antes que todo:** quien está en NO CONTACTAR (en `conversaciones.md` de LinkedIn o de Instagram) no entra en la ronda. Si alguien pide que no le escriban más, márcalo NO CONTACTAR con su frase y la fecha, y no le prepares ningún otro mensaje.
 2. **Clasifica cada persona.** Si está en `amigos.md` (por nombre o URL), es **Amigo/a**: va el mensaje cercano de ese archivo (¿comentó para apoyar o porque le interesa?), sin oferta ni seguimientos de los días 4 y 10. Si no, uno de los arquetipos de `arquetipos.md` por su cargo y lo que escribió (o `Pares` si es colega del rubro); si no hay cargo, dilo como supuesto. Si parece cercana pero no está en la lista (tutea con confianza, muchos contactos en común), pregúntale al usuario en vez de suponer.
    **Guarda la URL de su perfil** tal como aparece en el enlace de su nombre (https://www.linkedin.com/in/<usuario>/, sin parámetros), sin abrir perfiles para conseguirla. Va en la columna "Perfil (URL)".
    **Visitas al perfil** (Señal "visitó el perfil"), en cuatro grupos:

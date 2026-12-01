@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.13.0
+- **Un no se respeta:** regla 10 de `seguridad.md` y estado NO CONTACTAR, respetado por conversaciones, cuentas y `li-dm`.
+- **Carga de revisión:** pregunta del viernes en la tarjeta y medición en el analista, con propuesta de qué pausar si la carga supera el tiempo disponible.
+- Fuente: Martín Arosa, IPAP, "Los 11 agentes de Claude para tu área de marketing" (nov 2026), pasado por el filtro de 6 preguntas.
+
 ## 1.12.1
 - La revisora también pide variar saludo y despedida entre mensajes (sin fórmula fija).
 

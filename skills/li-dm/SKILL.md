@@ -129,6 +129,7 @@ Then stop. A third follow-up converts nobody and costs the relationship.
 
 ## Never
 
+- Never write again to someone who asked you to stop. Mark them NO CONTACTAR in `conversaciones.md` (rule "Un no se respeta" in `seguridad.md`). A "not now" goes to NUTRIR; a "stop" is forever.
 - Never send an automated connection or message sequence. Automated outreach
   tools violate LinkedIn's User Agreement and get accounts restricted. (The
   only exception is a message the user approved in the chat, sent one by one with pauses;
