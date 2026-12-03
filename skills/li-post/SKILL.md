@@ -18,6 +18,10 @@ description: Write a LinkedIn post from a raw idea using 21 proven hook formulas
 > `marca.md` and the voice files override the generic advice in this file
 > where they differ.
 
+> **Empatía.** Si existe `investigacion-empatia.md` en la carpeta de trabajo (plantilla en
+> `../../datos/investigacion-empatia.md`), elige de ahí la creencia que la pieza desarma y usa
+> sus palabras; no repitas lo que marca como saturado. Si no está aprobada, úsala como supuesto y dilo.
+>
 > **Arquetipos.** Antes de escribir, lee también `arquetipos.md` de la carpeta
 > de trabajo (plantilla en `../../datos/arquetipos.md`): elige **un** arquetipo
 > para la pieza, usa su dolor, su miedo, lo que busca y su reencuadre, y

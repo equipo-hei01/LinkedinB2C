@@ -14,6 +14,10 @@ description: 'Crea carruseles para LinkedIn (PDF) e Instagram (imágenes) con la
 > yo, mi perfil = `voz-persona`. Si no está claro, pregunta una vez
 > ofreciendo las dos. Escribe en español.
 
+> **Empatía.** Si existe `investigacion-empatia.md` en la carpeta de trabajo (plantilla en
+> `../../datos/investigacion-empatia.md`), elige de ahí la creencia que la pieza desarma y usa
+> sus palabras; no repitas lo que marca como saturado. Si no está aprobada, úsala como supuesto y dilo.
+>
 > **Arquetipos.** Lee `arquetipos.md` de la carpeta de trabajo y elige **un**
 > arquetipo para la pieza. La portada usa su gancho; las láminas siguen su
 > mapa narrativo (realidad, tensión, problema de fondo, consecuencia,

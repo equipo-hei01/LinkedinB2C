@@ -1,5 +1,8 @@
 # Cambios
 
+## 1.15.0
+- **Investigación de empatía** (`datos/investigacion-empatia.md`): plantilla universal con las 12 categorías (miedos, deseos, objeciones, problemas, creencias, preguntas, qué lo motiva, qué lo entristece, qué escucha, qué ve, qué piensa y dice, qué hace), lo saturado, lo no saturado y las palabras. Se llena primero con la marca, después con frases reales de clientes y lo que falte con investigación. li-post y li-carousel toman de ahí la creencia que la pieza desarma.
+
 ## 1.14.0
 - Chequeo automático de DMs (`skills/li-dm/dmcheck.py`, con `--prohibidas` para las palabras de la marca), en la ronda, el agente de conversaciones y la revisora.
 - `skills/li-rutina/sincronia.py` y paso de desfase de tareas en la auditoría mensual.

@@ -19,6 +19,7 @@ En `ejemplo/` (raíz del plugin) hay un juego de archivos llenos para una empres
 | --- | --- | --- |
 | `marca.md` | El ADN: identidad, cuentas y voces, cómo suena, metas, identidad visual y conexiones | todas las skills, agentes y tareas |
 | `arquetipos.md` | Los 1 a 4 tipos de cliente, cómo hablarle a cada uno y el reparto del contenido | todas las skills de escritura, voz-persona, voz-empresa, planificador-li, revisora-marca |
+| `investigacion-empatia.md` | Qué siente, cree y busca el cliente (12 categorías), lo saturado, lo no saturado y las palabras: de aquí sale la creencia que cada pieza desarma | li-post, li-carousel, li-plan, voz-persona, voz-empresa, radar |
 | `voz-persona.md` | La voz del perfil personal ("yo") | voz-persona, li-post, li-comment, li-reply, li-dm, revisora-marca |
 | `voz-empresa.md` | La voz de la página de empresa ("nosotros"), si hay página | voz-empresa, li-post, li-carousel, revisora-marca |
 | `ofertas.md` | Qué se vende, a quién, con qué llamado y link | li-post, li-dm, li-inbox, li-estratega |
